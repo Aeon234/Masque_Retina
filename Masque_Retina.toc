@@ -1,0 +1,13 @@
+## Interface: 120001, 120000
+## Title: Masque: Retina
+## Notes: High resolution, pixel perfect skin for Masque, that blends in well with the default Blizzard UI.
+## Version: 2.0.0
+## Author: jmxd, Aeon
+
+## Dependencies: Masque
+## DefaultState: Enabled
+
+## IconTexture: 7549108
+## X-Category: Interface Enhancements
+
+Skins.lua
